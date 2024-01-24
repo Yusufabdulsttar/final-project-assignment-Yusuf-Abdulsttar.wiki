@@ -6,6 +6,7 @@ Include at least one block diagram showing all hardware components and interacti
 
 - **Outcome**: A functional and well-integrated Linux shell, "myshell," deployed on a custom Linux image created with Yocto and tested on QEMU. This project demonstrates proficiency in system programming, Yocto customization, and QEMU emulation.
 
+# Block diagram
 ```  
 +--------------------------------+
 |        QEMU Deployment         |
@@ -36,13 +37,18 @@ Include at least one block diagram showing all hardware components and interacti
 - In this project, I will develop a custom Linux shell and utilize QEMU for emulation and testing purposes.
 
 # Previously Discussed Content
-- In this project, I will use: System Programming - Process Management - I/O Redirection and Pipelines- Signal Handling - Environment Variable Management - Command Line Parsing - Error Handling
+- Custom embedded Linux image creation using Yocto project for a Qemu target
+- System Programming 
+- Process Management 
+- I/O Redirection and Pipelines
+- Signal Handling 
+- Environment Variable Management 
+- Command Line Parsing 
+- Error Handling
 
 # Source Code Organization
 - Yocto Repository will be hosted.
 
 # Schedule Page
 - the [Schedule Page](https://github.com/users/Yusufabdulsttar/projects/1)
-***
 
-***
