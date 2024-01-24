@@ -35,6 +35,19 @@
 # Hardware Platform
 - In this project, I will develop a custom Linux shell and utilize QEMU for emulation and testing purposes.
 
+# Open Source Projects Used
+- N/A
+
+# New Content
+- "Through the "Myshell project, I aim to substantially enhance my understanding and expertise in system programming and shell programming. This endeavor will not only refine my existing knowledge but also introduce me to advanced concepts and techniques in these areas. Specifically, I expect to gain insights into:
+
+- In-Depth System Programming: Delving deeper into how operating systems work, particularly Linux, by handling low-level system calls, process management, and memory management.
+
+- Advanced Shell Programming: Gaining a more profound understanding of shell scripting and command-line tools, which are essential for effective shell development.
+
+# Shared Material
+- N/A
+
 # Previously Discussed Content
 - Custom embedded Linux image creation using Yocto project for a Qemu target
 - System Programming 
@@ -47,6 +60,9 @@
 
 # Source Code Organization
 - Yocto Repository will be hosted.
+
+# Team project members
+- myself (Yusuf Abdulsttar).
 
 # Schedule Page
 - the [Schedule Page](https://github.com/users/Yusufabdulsttar/projects/1)
