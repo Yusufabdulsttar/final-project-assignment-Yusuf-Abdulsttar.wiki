@@ -1,5 +1,4 @@
 # Overview
-Include at least one block diagram showing all hardware components and interactions.
 - **Title**: Custom Linux Shell (myshell) Implementation with Yocto and QEMU Deployment
 
 - **Objective**: Develop "myshell a custom Linux shell" and utilize Yocto for creating a custom image to deploy on QEMU. This project aims to enhance understanding of system programming, Yocto Project, and QEMU emulation.
