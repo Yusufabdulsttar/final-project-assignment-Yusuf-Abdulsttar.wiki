@@ -38,13 +38,6 @@
 # Open Source Projects Used
 - N/A
 
-# New Content
-- "Through the "Myshell project, I aim to substantially enhance my understanding and expertise in system programming and shell programming. This endeavor will not only refine my existing knowledge but also introduce me to advanced concepts and techniques in these areas. Specifically, I expect to gain insights into:
-
-- In-Depth System Programming: Delving deeper into how operating systems work, particularly Linux, by handling low-level system calls, process management, and memory management.
-
-- Advanced Shell Programming: Gaining a more profound understanding of shell scripting and command-line tools, which are essential for effective shell development.
-
 # Shared Material
 - N/A
 
@@ -57,6 +50,13 @@
 - Environment Variable Management 
 - Command Line Parsing 
 - Error Handling
+
+# New Content
+- "Through the "Myshell project, I aim to substantially enhance my understanding and expertise in system programming and shell programming. This endeavor will not only refine my existing knowledge but also introduce me to advanced concepts and techniques in these areas. Specifically, I expect to gain insights into:
+
+- In-Depth System Programming: Delving deeper into how operating systems work, particularly Linux, by handling low-level system calls, process management, and memory management.
+
+- Advanced Shell Programming: Gaining a more profound understanding of shell scripting and command-line tools, which are essential for effective shell development.
 
 # Source Code Organization
 - Yocto Repository will be hosted.
