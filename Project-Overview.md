@@ -30,7 +30,7 @@
 ```
 
 # Target Build System
-- In this project, I will develop a custom Linux shell using the Yocto Project, enabling a tailored and efficient development environment for the shell's implementation.
+- In this project, I will develop a custom Linux shell using the Yocto Project.
 
 # Hardware Platform
 - In this project, I will develop a custom Linux shell and utilize QEMU for emulation and testing purposes.
