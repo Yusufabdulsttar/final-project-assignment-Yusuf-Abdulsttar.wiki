@@ -67,3 +67,9 @@
 # Schedule Page
 - the [Schedule Page](https://github.com/users/Yusufabdulsttar/projects/1)
 
+# Future Work in Shell Implementation
+- Tab Completion: Enhancing user experience with suggestions and command/path/file completion for increased efficiency.
+- Redirection: Improving redirection capabilities for more flexible input/output stream management.
+- Scripting Support: Enabling script execution for task automation and extending functionality.
+- History Management: Implementing command history navigation and search features for improved user productivity.
+
