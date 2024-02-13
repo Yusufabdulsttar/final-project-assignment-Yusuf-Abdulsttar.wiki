@@ -67,6 +67,9 @@
 # Schedule Page
 - the [Schedule Page](https://github.com/users/Yusufabdulsttar/projects/1)
 
+# Video Demo:
+- the [Video Demo](https://github.com/Yusufabdulsttar/final-project-assignment-Yusuf-Abdulsttar/wiki/Yusuf-Final-Project-Video)
+
 # Future Work in Shell Implementation
 - Tab Completion: Enhancing user experience with suggestions and command/path/file completion for increased efficiency.
 - Redirection: Improving redirection capabilities for more flexible input/output stream management.
